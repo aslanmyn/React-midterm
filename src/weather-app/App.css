@@ -1,0 +1,133 @@
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: #0d1117;
+    color: #e6edf3;
+    min-height: 100vh;
+}
+
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 90px 20px 40px 20px;
+}
+
+
+h1 {
+    text-align: center;
+    font-weight: 600;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+
+.search-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #161b22;
+    border-bottom: 1px solid #30363d;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    z-index: 100;
+}
+
+.search-bar input,
+.search-bar select {
+    background: #0d1117;
+    color: #e6edf3;
+    border: 1px solid #30363d;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.search-bar input:focus,
+.search-bar select:focus {
+    outline: 1px solid #58a6ff;
+}
+
+.search-bar button {
+    background: #238636;
+    border: none;
+    color: white;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-bar button:hover {
+    background: #2ea043;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+    justify-items: center;
+    margin-top: 30px;
+}
+
+
+.card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 16px;
+    width: 100%;
+    max-width: 320px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.card h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    color: #58a6ff;
+}
+
+.card p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+
+.error {
+    background: #da3633;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    margin: 12px auto;
+    width: fit-content;
+    color: white;
+}
+
+
+.loading {
+    text-align: center;
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+
+@media (max-width: 900px) {
+    .search-bar {
+        flex-wrap: wrap;
+    }
+    .container {
+        padding-top: 130px;
+    }
+}
